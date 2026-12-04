@@ -27,3 +27,6 @@ gradlew.bat installDebug
 
 ## 使い方
 [CookingRecipe](https://github.com/YakohACT/CookingRecipe)とほとんど同じ
+
+## 関連URL
+[アイコン引用元](https://iconbu.com/illust/9579)
