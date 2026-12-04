@@ -18,9 +18,14 @@
 **USBデバックはリスクもあるため、自己責任で**
 
 ### PC側
-コマンドプロンプトやターミナルで、CookingRecipe_Androidのフォルダに移動し、
-```terminal
+コマンドプロンプトやターミナルでCookingRecipe_Androidのフォルダに移動し、\
+Windowsは
+```
 gradlew.bat installDebug
+```
+MacOSとLinuxは
+```
+gradlew installDebug
 ```
 を実行するとビルドからインストールまで全部やります。\
 それは嫌だ！！！！って人は頑張ってAPKを作ってadbするか、Android StudioでRunしてね。
